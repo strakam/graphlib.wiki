@@ -33,7 +33,8 @@ Tipy na ďalšie algoritmy sú:
 * farbenie grafu
 * A\*
 
-### DataStructures
+
+### DataStructures
 ###### Halda
 V tomto priečinku sa nachádza implementácia haldy, ktorá je využitá na Dijkstrov algoritmus.
 Obsahuje interný struct Vertex, ktorý má v sebe informácie potrebné pre porovnávanie v halde
