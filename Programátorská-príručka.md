@@ -22,7 +22,12 @@ sa v nej metódy, ktoré využívajú obe grafy. Sú to metódy ktoré manipuluj
 Ďalšími možnými metódami sú: invertovanie hrany
 * **Graph.cs** - obsahuje implementáciu triedy **Graph.cs**. Tu by sa mali nachádzať iba metódy, ktoré platia pre triedu **Graph**.
 
-
+### Interná reprezentácia grafu
+Grafy sú interne reprezentované ako slovník, kde kľúč je názov vrcholu (long) a hodnota spojená s kľúčom je **List<Edge>**, čiže zoznam hrán,
+ktoré sú spojené s daným vrcholom. Kód deklarácie a inicializácie:
+```c#
+Dictionary<long, List<Edge>> graph = new Dictionary<long, List<Edge>>();
+```
 ### Algorithms
 Každý väčší algoritmus je v samostatnom súbore. Každý algoritmus je implementovaný v jemu príslušnej
 statickej triede. Ak návratová hodnota algoritmu je komplexnejšia než jeden List, metóda by mala vraciať
