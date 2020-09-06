@@ -17,7 +17,7 @@ Tento priečinok je rozdelený na tri podpriečinky:
 opisujú hrany v grafe. 
 * **SharedGraph.cs** - Všeobecná trieda, z ktorej dedia triedy **Graph** a **OrientedGraph**. Nachádzajú
 sa v nej metódy, ktoré využívajú obe grafy. Sú to metódy ktoré manipulujú s grafom (pridávajú a mažú vrcholy a hrany) alebo vypisujú reprezentáciu grafu.
-* **GraphProperties.cs** - V tomto priečinku sa nachádzajú vlastnosti grafov (ide o oddelenie metód a vlastností pre väčšiu prehľadnosť. Každá vlastnosť grafu by mala byť deklarovaná v tomto súbore. Ďalšie vlastnosti ktoré môžu pribudnúť sú: počet hrán, počet súvislých komponent, stredný bod, priemer grafu..
+* **GraphProperties.cs** - V tomto priečinku sa nachádzajú vlastnosti grafov (ide o oddelenie metód a vlastností pre väčšiu prehľadnosť). Každá vlastnosť grafu by mala byť deklarovaná v tomto súbore. Ďalšie vlastnosti ktoré môžu pribudnúť sú: počet hrán, počet súvislých komponent, stredný bod, priemer grafu..
 
 
 ### Algorithms
