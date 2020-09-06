@@ -20,7 +20,8 @@ vracia inštanciu triedy **SpanningTreeInfo**, ktorá obsahuje cenu kostry a sam
 Tipy na ďalšie algoritmy sú:
 * Minimálne párenie
 * farbenie grafu
-* A\*
+* A*
+
 
 #### DataStructures
 V tomto priečinku sa nachádza implementácia haldy, kto
