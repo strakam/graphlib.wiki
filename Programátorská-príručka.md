@@ -5,7 +5,7 @@ Kód je rozdelený do troch priečinkov:
 * tests - v tomto priečinku sú unit a performance testy
 * example - tu sa nachádzajú ukážky programu
 
-### graphlib
+## graphlib
 
 Tento priečinok je rozdelený na tri podpriečinky:
 * Algorithms - tu sa nachádzajú implementácie algoritmov, ktoré nijako neupravujú grafy
@@ -23,5 +23,43 @@ Tipy na ďalšie algoritmy sú:
 * A*
 
 
-#### DataStructures
-V tomto priečinku sa nachádza implementácia haldy, kto
+### DataStructures
+###### Halda
+V tomto priečinku sa nachádza implementácia haldy, ktorá je využitá na Dijkstrov algoritmus.
+Obsahuje interný struct Vertex, ktorý má v sebe informácie potrebné pre porovnávanie v halde
+alebo len potrebné dáta pre užívateľa. Ten je možné zmeniť podľa vlastnej potreby.
+
+Halda taktiež obsahuje metódu compare, ktorá porovnáva jej prvky. Užívateľ ju môže upraviť
+pre vlastné účely.
+
+Na použitie haldy je potrebné najprv vytvoriť jej inštanciu.
+```c#
+Heap halda = new Heap();
+```
+
+
+###### UnionFind
+UnionFind sa nachádza v statickej triede, ktorá implementuje metódy union a find.
+Jeho vnútorná implementácia využíva struct **UFvertex**, ktorý si pre každý vrchol
+pamätá jeho rodiča v tejto štruktúre a taktiež počet všetkych jeho potomkov.
+
+Táto štruktúra je implementovaná v slovníku, v ktorom kľúč je daný vrchol a hodnota
+je vnútorná interpretácia vrcholu v UnionFind DS
+```c#
+Dicionary<long, UFvertex> UFdictionary = new Dictionary<long, UFvertex>();
+```
+Struct **UFvertex** má konštruktor, ktorý príjma pôvodného rodiča daného vrhcolu.
+Väčšinou je tento rodič samotný vrchol.
+```c#
+UFdictionary.Add(5, new UFvertex(5));
+```
+Na spojenie dvoch komponent slúži metóda Union, ktorá berie ako prvý vstupný
+parameter hranu(typ Edge) a ako druhý parameter berie referenciu na samotnú DS štrukúru(slovník).
+Jej navrátovou hodnotou je **bool**, ktorý hovorí či spojenie týchto komponent nastalo.
+```c#
+bool merged = UnionFind.Union(edgeAtoB, ref UFdictionary);
+if(merged)
+{
+  Console.WriteLine("merge happened");
+}
+```
