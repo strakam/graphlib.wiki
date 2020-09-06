@@ -12,6 +12,14 @@ Tento priečinok je rozdelený na tri podpriečinky:
 * DataStructures - v tomto priečinku sú implementácie datových štruktúr, ktoré sú využívane algoritmami
 * Graphs - implementácie grafových tried (ich metód a vlastností)
 
+### Graphs
+* **Edge.cs** - v tomto priečinku je implementácia triedy Edge. Obsahuje parametre, ktoré
+opisujú hrany v grafe. 
+* **SharedGraph.cs** - Všeobecná trieda, z ktorej dedia triedy **Graph** a **OrientedGraph**. Nachádzajú
+sa v nej metódy, ktoré využívajú obe grafy. Sú to metódy ktoré manipulujú s grafom (pridávajú a mažú vrcholy a hrany) alebo vypisujú reprezentáciu grafu.
+* **GraphProperties.cs** - V tomto priečinku sa nachádzajú vlastnosti grafov (ide o oddelenie metód a vlastností pre väčšiu prehľadnosť. Každá vlastnosť grafu by mala byť deklarovaná v tomto súbore. Ďalšie vlastnosti ktoré môžu pribudnúť sú: počet hrán, počet súvislých komponent, stredný bod, priemer grafu..
+
+
 ### Algorithms
 Každý väčší algoritmus je v samostatnom súbore. Každý algoritmus je implementovaný v jemu príslušnej
 statickej triede. Ak návratová hodnota algoritmu je komplexnejšia než jeden List, metóda by mala vraciať
@@ -20,8 +28,7 @@ vracia inštanciu triedy **SpanningTreeInfo**, ktorá obsahuje cenu kostry a sam
 Tipy na ďalšie algoritmy sú:
 * Minimálne párenie
 * farbenie grafu
-* A*
-
+* A\*
 
 ### DataStructures
 ###### Halda
