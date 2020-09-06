@@ -12,7 +12,7 @@ Tento priečinok je rozdelený na tri podpriečinky:
 * DataStructures - v tomto priečinku sú implementácie datových štruktúr, ktoré sú využívane algoritmami
 * Graphs - implementácie grafových tried (ich metód a vlastností)
 
-#### Algorithms
+### Algorithms
 Každý väčší algoritmus je v samostatnom súbore. Každý algoritmus je implementovaný v jemu príslušnej
 statickej triede. Ak návratová hodnota algoritmu je komplexnejšia než jeden List, metóda by mala vraciať
 inštanciu structu alebo triedy, ktorá obsahuje potrebné výstupné hodnoty. Napríklad metóda **GetSpanning**
