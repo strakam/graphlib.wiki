@@ -10,7 +10,7 @@ Kód je rozdelený do troch priečinkov:
 Tento priečinok je rozdelený na tri podpriečinky:
 * Algorithms - tu sa nachádzajú implementácie algoritmov, ktoré nijako neupravujú grafy
 * DataStructures - v tomto priečinku sú implementácie datových štruktúr, ktoré sú využívane algoritmami
-* Graphs - implementácie grafových tried (ich metód a vlastností)
+* Graphs - implementácie grafových tried (ich metód a vlastností)
 
 ### Graphs
 * **Edge.cs** - v tomto priečinku je implementácia triedy Edge. Obsahuje parametre, ktoré
