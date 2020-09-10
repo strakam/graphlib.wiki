@@ -91,10 +91,10 @@ v priečinku **benchmark**.
 ### PerformanceTest.hs
 Je vstupným súborom konzolovej aplikácie. V metóde Main je zavolaná metóda Benchmark.
 
-Metóda Benchmark berie na vstup počet vrcholov, maximálny počet hrán, inkrement, v akom sa bude počet hran zvačšovať
-a názov vystupného súboru.
+Metóda Benchmark berie na vstup počet vrcholov, maximálny počet hrán, inkrement, v akom sa bude počet hran zvačšovať,
+počet, koľko krát sa má daný algoritmus na jeden graf zavolať a názov vystupného súboru.
 ```c#
-static void Benchmark(int vertices, int maxEdges, int increment, string filename)
+static void Benchmark(int vertices, int maxEdges, int increment, int repetitions, string filename)
 ```
 Osoba, ktorá chce otestovať svoj algoritmus, by mala vložiť jeho zavolanie medzi
 **timer.Start()** a **timer.Stop()**.
