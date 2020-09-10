@@ -111,5 +111,13 @@ ktoré vytvoria graf s počtom vrcholov **noVertices** a počtom hrán **noEdges
 Tento graf by mal užívateľ vytvoriť pred volaním metódy **timer.Start()**,
 pretože aj vytvorenie grafu zaberá čas.
 
-Výstup metódy benchmark je uložený v priečinku **Results/Data** v csv súbore.
+Výstup metódy Benchmark je uložený v priečinku **Results/Data** v csv súbore.
 
+V priečinku **Results** sa nachádza skript **./generator.py**, ktorý vygeneruje graf
+výkonu týchto metód. Tento skript sa volá s dvomi parametrami a to sú vstupné .csv súbory,
+ktoré budú vygrafované. Dva sú preto, aby každý algoritmus bol vyskúšaný na rôznom maximánom
+počte hrán alebo vrcholov. Po spustení skriptu vyskočí dialóg, od ktorého skript požiada
+názov grafu (napríklad 'Dijkstra performance'), názov výstupného súboru, názov(label)
+krivky jedneho súboru a názov(label) krivky druhého súboru.
+
+Následne skript vygeneruje .png súbory do priečinku **Results/Graphs**.
