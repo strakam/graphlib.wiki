@@ -120,4 +120,4 @@ počte hrán alebo vrcholov. Po spustení skriptu vyskočí dialóg, od ktorého
 názov grafu (napríklad 'Dijkstra performance'), názov výstupného súboru, názov(label)
 krivky jedneho súboru a názov(label) krivky druhého súboru.
 
-Následne skript vygeneruje .png súbory do priečinku **Results/Graphs**.
+Následne skript vygeneruje .png súbory do priečinku **Results/Plots**.
